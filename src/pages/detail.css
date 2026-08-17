@@ -1,0 +1,119 @@
+:root {
+   --pounamu-900: red; --pounamu-700: red; --pounamu-500: red;
+  --cream-50: #FAF7F0;
+  --ink-900: #201F1C; --ink-600: #5C5A53; --ink-400: #8B897F;
+  --line: #E3DED0;
+  --success-bg: #E5F0DC; --success-text: #3B6D11;
+  --warn-bg: #FBEFD9; --warn-text: #8A5A0B;
+  --shadow: 0 1px 2px rgba(32,31,28,0.06), 0 4px 16px rgba(32,31,28,0.05);
+}
+
+.dt-page {
+  min-height: 100vh;
+  background: var(--cream-50);
+  color: var(--ink-900);
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.dt-content {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 36px 32px 64px;
+}
+
+.dt-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink-600);
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.dt-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 24px 28px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.dt-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.dt-title {
+  font-size: 17px;
+  color: var(--pounamu-900);
+  margin: 0;
+  font-family: 'Fraunces', serif;
+}
+
+.dt-sub {
+  font-size: 13px;
+  color: var(--ink-600);
+  margin: 2px 0 0;
+}
+
+.dt-badge {
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.dt-badge.complete { background: var(--success-bg); color: var(--success-text); }
+.dt-badge.processing { background: var(--warn-bg); color: var(--warn-text); }
+
+.dt-transcript-box { padding-top: 0; }
+
+.dt-transcript-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: 340px;
+  overflow-y: auto;
+}
+
+.dt-line-speaker { font-size: 12px; color: var(--ink-400); margin: 0 0 2px; }
+.dt-line-text { font-size: 14px; margin: 0; line-height: 1.55; }
+
+.dt-export-row {
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+  padding-top: 16px;
+}
+
+.dt-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  background: #fff;
+  color: var(--pounamu-900);
+  transition: opacity 0.15s;
+}
+
+.dt-btn:hover { opacity: 0.85; }
+
+@media (max-width: 640px) {
+  .dt-content { padding: 24px 16px 48px; }
+}
